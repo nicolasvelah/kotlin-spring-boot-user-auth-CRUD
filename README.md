@@ -100,3 +100,32 @@ java -jar build/libs/capmation-0.0.1-SNAPSHOT.jar
 - Write unit/integration tests.
 - Configure CI/CD pipeline.
 - Centralized logging management.
+
+---
+
+## 👤 Author
+
+This project is authored and maintained by **Nicolás Velah**.  
+It is part of a professional portfolio and serves as the starting point for new backend projects requiring authentication and role management.
+
+---
+
+## 📜 License
+
+This project is the intellectual property of **Nicolás Velah**.  
+It may be used for **educational and reference purposes**.  
+For **commercial use**, explicit permission from the author is required.
+
+---
+
+## 🤝 For Recruiters / Hiring Managers
+
+This project demonstrates:
+
+- Implementation of **Clean Architecture** and **Dependency Injection** in Node.js/TypeScript.  
+- Secure **JWT authentication** with refresh tokens.  
+- **Role-based authorization** middleware and user management.  
+- Modular controllers and route structure for scalability.  
+- Professional coding standards, environment configuration, and error handling.  
+
+It highlights the ability to deliver **production-ready backend systems** with a strong emphasis on maintainability, security, and developer experience.  
