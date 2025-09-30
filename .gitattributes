@@ -1,7 +1,7 @@
-# Normaliza a LF en el repo
+# Normalize to LF in the repo
 *           text=auto eol=lf
 
-# Archivos específicos
+# Specific files
 *.kt        text eol=lf
 *.kts       text eol=lf
 *.java      text eol=lf
@@ -17,12 +17,12 @@ settings.gradle text eol=lf
 gradlew      text eol=lf
 gradlew.bat  text eol=crlf
 
-# Scripts Windows
+# Windows Scripts
 *.bat       text eol=crlf
 *.cmd       text eol=crlf
 *.ps1       text eol=crlf
 
-# Binarios
+# Binaries
 *.png       binary
 *.jpg       binary
 *.jpeg      binary

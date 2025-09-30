@@ -16,8 +16,8 @@ data class CreateUserReq(
 
 data class UpdateUserReq(
     val email: String? = null,
-    val password: String? = null,           // si viene, se re-encodea
-    val roles: Set<String>? = null,         // requiere ROLE_ADMIN para cambiar roles
+    val password: String? = null,          
+    val roles: Set<String>? = null,   
     val enabled: Boolean? = null
 )
 
